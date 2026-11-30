@@ -1,10 +1,10 @@
 # Imij releases
 
-Downloads for [Imij](https://imij.app), an image editor for Apple Silicon Macs.
+Downloads for [Imij](https://imij.app/), an image editor for Mac.
 
 **[Download the latest version](https://github.com/shanna-24/imij-releases/releases/latest/download/Imij.dmg)** · [All releases](https://github.com/shanna-24/imij-releases/releases)
 
-Imij needs a Mac with Apple Silicon and macOS 12 or later. Some features need a newer macOS.
+Imij needs macOS 12 or later. Some features need a newer macOS.
 
 This repository holds release downloads and notes only.
 
