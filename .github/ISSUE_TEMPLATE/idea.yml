@@ -1,0 +1,19 @@
+name: Idea or feedback
+description: Suggest something new, or tell us what could be better.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How would it help?
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: Optional. Help › Copy System Details, then paste it here.

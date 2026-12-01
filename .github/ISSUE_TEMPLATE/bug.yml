@@ -1,0 +1,36 @@
+name: Bug
+description: Something in Imij doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: For an idea or suggestion, use the [Idea or feedback form](https://github.com/shanna-24/imij-releases/issues/new?template=idea.yml) instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: "1. Open a photo\n2. Choose …\n3. …"
+  - type: textarea
+    id: files
+    attributes:
+      label: Images or screenshots
+      description: Drag them in here if they help. Leave out anything private.
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: Filled in by Help › Report a Problem…. Otherwise use Help › Copy System Details and paste it here.
+    validations:
+      required: true
