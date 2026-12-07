@@ -31,6 +31,6 @@ body:
     id: system
     attributes:
       label: System
-      description: Filled in by Help › Report a Problem…. Otherwise use Help › Copy System Details and paste it here.
+      description: In Imij, choose Help › Copy System Details and paste it here.
     validations:
       required: true
